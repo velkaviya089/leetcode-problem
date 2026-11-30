@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/velkaviya089/leetcode-problem/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/velkaviya089/leetcode-problem/tree/master/0459-repeated-substring-pattern) |
 | [0516-longest-palindromic-subsequence](https://github.com/velkaviya089/leetcode-problem/tree/master/0516-longest-palindromic-subsequence) |
+| [0551-student-attendance-record-i](https://github.com/velkaviya089/leetcode-problem/tree/master/0551-student-attendance-record-i) |
 | [0686-repeated-string-match](https://github.com/velkaviya089/leetcode-problem/tree/master/0686-repeated-string-match) |
 | [0709-to-lower-case](https://github.com/velkaviya089/leetcode-problem/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/velkaviya089/leetcode-problem/tree/master/0771-jewels-and-stones) |
