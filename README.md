@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/velkaviya089/leetcode-problem/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/velkaviya089/leetcode-problem/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0518-coin-change-ii) |
+| [0552-student-attendance-record-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0552-student-attendance-record-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/velkaviya089/leetcode-problem/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/velkaviya089/leetcode-problem/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/velkaviya089/leetcode-problem/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
