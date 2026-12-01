@@ -719,6 +719,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/velkaviya089/leetcode-problem/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/velkaviya089/leetcode-problem/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/velkaviya089/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/velkaviya089/leetcode-problem/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/velkaviya089/leetcode-problem/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/velkaviya089/leetcode-problem/tree/master/0232-implement-queue-using-stacks) |
@@ -735,6 +736,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/velkaviya089/leetcode-problem/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/velkaviya089/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0101-symmetric-tree) |
@@ -785,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/velkaviya089/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0100-same-tree) |
@@ -808,6 +811,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/velkaviya089/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0100-same-tree) |
