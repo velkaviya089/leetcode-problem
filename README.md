@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/velkaviya089/leetcode-problem/tree/master/0416-partition-equal-subset-sum) |
+| [0427-construct-quad-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0427-construct-quad-tree) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/velkaviya089/leetcode-problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/velkaviya089/leetcode-problem/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/velkaviya089/leetcode-problem/tree/master/0494-target-sum) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0324-wiggle-sort-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/velkaviya089/leetcode-problem/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0427-construct-quad-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/velkaviya089/leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 ## Pigeonhole Principle
 |  |
@@ -724,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/velkaviya089/leetcode-problem/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/velkaviya089/leetcode-problem/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/velkaviya089/leetcode-problem/tree/master/0240-search-a-2d-matrix-ii) |
+| [0427-construct-quad-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0427-construct-quad-tree) |
 | [0695-max-area-of-island](https://github.com/velkaviya089/leetcode-problem/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/velkaviya089/leetcode-problem/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/velkaviya089/leetcode-problem/tree/master/0778-swim-in-rising-water) |
@@ -833,6 +836,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/velkaviya089/leetcode-problem/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0337-house-robber-iii](https://github.com/velkaviya089/leetcode-problem/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/velkaviya089/leetcode-problem/tree/master/0404-sum-of-left-leaves) |
+| [0427-construct-quad-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0427-construct-quad-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/velkaviya089/leetcode-problem/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/velkaviya089/leetcode-problem/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/velkaviya089/leetcode-problem/tree/master/0543-diameter-of-binary-tree) |
