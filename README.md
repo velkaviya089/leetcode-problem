@@ -474,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1507-reformat-date](https://github.com/velkaviya089/leetcode-problem/tree/master/1507-reformat-date) |
 | [1668-maximum-repeating-substring](https://github.com/velkaviya089/leetcode-problem/tree/master/1668-maximum-repeating-substring) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/velkaviya089/leetcode-problem/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/velkaviya089/leetcode-problem/tree/master/2288-apply-discount-to-prices) |
 ## Trie
 |  |
 | ------- |
