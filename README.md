@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/velkaviya089/leetcode-problem/tree/master/0904-fruit-into-baskets) |
 | [1122-relative-sort-array](https://github.com/velkaviya089/leetcode-problem/tree/master/1122-relative-sort-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/velkaviya089/leetcode-problem/tree/master/1357-apply-discount-every-n-orders) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/velkaviya089/leetcode-problem/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1447-simplified-fractions](https://github.com/velkaviya089/leetcode-problem/tree/master/1447-simplified-fractions) |
 | [1507-reformat-date](https://github.com/velkaviya089/leetcode-problem/tree/master/1507-reformat-date) |
 | [1668-maximum-repeating-substring](https://github.com/velkaviya089/leetcode-problem/tree/master/1668-maximum-repeating-substring) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/velkaviya089/leetcode-problem/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/velkaviya089/leetcode-problem/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/velkaviya089/leetcode-problem/tree/master/2288-apply-discount-to-prices) |
 ## Trie
