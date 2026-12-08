@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/velkaviya089/leetcode-problem/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/velkaviya089/leetcode-problem/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
+| [2256-minimum-average-difference](https://github.com/velkaviya089/leetcode-problem/tree/master/2256-minimum-average-difference) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/velkaviya089/leetcode-problem/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/velkaviya089/leetcode-problem/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/velkaviya089/leetcode-problem/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/velkaviya089/leetcode-problem/tree/master/2256-minimum-average-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
