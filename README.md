@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/velkaviya089/leetcode-problem/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/velkaviya089/leetcode-problem/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/velkaviya089/leetcode-problem/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/velkaviya089/leetcode-problem/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
 |  |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/velkaviya089/leetcode-problem/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/velkaviya089/leetcode-problem/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/velkaviya089/leetcode-problem/tree/master/2288-apply-discount-to-prices) |
+| [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -654,6 +657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/velkaviya089/leetcode-problem/tree/master/1392-longest-happy-prefix) |
 | [1408-string-matching-in-an-array](https://github.com/velkaviya089/leetcode-problem/tree/master/1408-string-matching-in-an-array) |
 | [1668-maximum-repeating-substring](https://github.com/velkaviya089/leetcode-problem/tree/master/1668-maximum-repeating-substring) |
+| [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
