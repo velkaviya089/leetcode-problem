@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/velkaviya089/leetcode-problem/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/velkaviya089/leetcode-problem/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/velkaviya089/leetcode-problem/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/velkaviya089/leetcode-problem/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/velkaviya089/leetcode-problem/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/velkaviya089/leetcode-problem/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/velkaviya089/leetcode-problem/tree/master/2301-match-substring-after-replacement) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
@@ -733,6 +735,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/velkaviya089/leetcode-problem/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/velkaviya089/leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/velkaviya089/leetcode-problem/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/velkaviya089/leetcode-problem/tree/master/2295-replace-elements-in-an-array) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Euclidean Algorithm
