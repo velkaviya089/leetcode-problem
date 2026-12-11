@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/velkaviya089/leetcode-problem/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/velkaviya089/leetcode-problem/tree/master/1584-min-cost-to-connect-all-points) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/velkaviya089/leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1834-single-threaded-cpu](https://github.com/velkaviya089/leetcode-problem/tree/master/1834-single-threaded-cpu) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/velkaviya089/leetcode-problem/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/velkaviya089/leetcode-problem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/velkaviya089/leetcode-problem/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/velkaviya089/leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/velkaviya089/leetcode-problem/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/velkaviya089/leetcode-problem/tree/master/1122-relative-sort-array) |
+| [1834-single-threaded-cpu](https://github.com/velkaviya089/leetcode-problem/tree/master/1834-single-threaded-cpu) |
 | [2248-intersection-of-multiple-arrays](https://github.com/velkaviya089/leetcode-problem/tree/master/2248-intersection-of-multiple-arrays) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 ## Brainteaser
@@ -604,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/velkaviya089/leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/velkaviya089/leetcode-problem/tree/master/1046-last-stone-weight) |
 | [1514-path-with-maximum-probability](https://github.com/velkaviya089/leetcode-problem/tree/master/1514-path-with-maximum-probability) |
+| [1834-single-threaded-cpu](https://github.com/velkaviya089/leetcode-problem/tree/master/1834-single-threaded-cpu) |
 | [2974-minimum-number-game](https://github.com/velkaviya089/leetcode-problem/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/velkaviya089/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Quickselect
